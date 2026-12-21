@@ -1,0 +1,239 @@
+{
+  "username": "SANGAMBOTS",
+  "name": "Sangam Singh",
+  "shortName": "SANGAM",
+  "role": "Full Stack & AI Developer",
+  "location": "Punjab, India",
+  "crop": {
+    "left": 390,
+    "top": 0,
+    "width": 510,
+    "height": 510
+  },
+  "about": [
+    [
+      "2026-12-21",
+      "fix: restore download progress in KiwiDL"
+    ],
+    [
+      "2026-12-21",
+      "feat: retry interrupted Telegram uploads"
+    ],
+    [
+      "2026-11-26",
+      "feat: turn photos and text into stickers"
+    ],
+    [
+      "2025-12-14",
+      "init: join GitHub"
+    ]
+  ],
+  "stack": [
+    "Python",
+    "C++",
+    "JavaScript",
+    "TypeScript",
+    "Node.js",
+    "React",
+    "Next.js",
+    "Django",
+    "MongoDB",
+    "PostgreSQL",
+    "Redis",
+    "Docker",
+    "Kubernetes",
+    "Linux",
+    "Git",
+    "PyTorch"
+  ],
+  "projects": [
+    {
+      "name": "kiwidl",
+      "link": "https://github.com/SANGAMBOTS/kiwidl",
+      "description": "Download media and extract audio from links in Telegram.",
+      "language": "Python",
+      "tags": [
+        "Telegram",
+        "Media"
+      ],
+      "symbol": "download"
+    },
+    {
+      "name": "Kiwigram",
+      "link": "https://github.com/SANGAMBOTS/Kiwigram",
+      "description": "Use Telegram on Android with a customized client.",
+      "language": "Java",
+      "tags": [
+        "Android",
+        "Messaging"
+      ],
+      "symbol": "android"
+    },
+    {
+      "name": "kiwimusicapi",
+      "link": "https://github.com/SANGAMBOTS/kiwimusicapi",
+      "description": "Search and cache music for bots and HTTP clients.",
+      "language": "Rust",
+      "tags": [
+        "HTTP",
+        "Audio"
+      ],
+      "symbol": "audio"
+    },
+    {
+      "name": "KiwiStickerbot",
+      "link": "https://github.com/SANGAMBOTS/KiwiStickerbot",
+      "description": "Turn photos or text into Telegram stickers and remove backgrounds.",
+      "language": "Python",
+      "tags": [
+        "Pyrogram",
+        "Pillow"
+      ],
+      "symbol": "sticker"
+    }
+  ],
+  "links": {
+    "Instagram": "",
+    "GitHub": "https://github.com/SANGAMBOTS",
+    "LinkedIn": "",
+    "Email": ""
+  },
+  "fallbackLinks": {
+    "Instagram": [
+      "KiwiDL",
+      "https://dl.kiwiapi.net"
+    ],
+    "LinkedIn": [
+      "Projects",
+      "https://github.com/SANGAMBOTS?tab=repositories"
+    ],
+    "Email": [
+      "Stickers",
+      "https://github.com/SANGAMBOTS/KiwiStickerbot"
+    ]
+  },
+  "portrait": "profile/portrait.json",
+  "mask": {
+    "left": [
+      40,
+      40,
+      17,
+      15,
+      13,
+      11,
+      10,
+      9,
+      9,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      9,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      15,
+      16,
+      17,
+      16,
+      15,
+      9,
+      5,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "right": [
+      0,
+      0,
+      23,
+      25,
+      27,
+      29,
+      30,
+      31,
+      31,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      31,
+      31,
+      30,
+      30,
+      29,
+      29,
+      28,
+      28,
+      28,
+      30,
+      30,
+      30,
+      31,
+      32,
+      34,
+      36,
+      38,
+      39,
+      39,
+      39,
+      39,
+      39
+    ]
+  },
+  "focus": "Telegram bots & media APIs",
+  "lightIconColors": {
+    "Python": "#3776AB",
+    "C++": "#00599C",
+    "JavaScript": "#F7DF1E",
+    "TypeScript": "#3178C6",
+    "Node.js": "#38863C",
+    "React": "#008DB8",
+    "Next.js": "#111111",
+    "Django": "#0C6246",
+    "MongoDB": "#168444",
+    "PostgreSQL": "#336791",
+    "Redis": "#CE2925",
+    "Docker": "#0879DD",
+    "Kubernetes": "#326CE5",
+    "Linux": "#222222",
+    "Git": "#F05032",
+    "PyTorch": "#EE4C2C"
+  },
+  "darkIconColors": {
+    "Python": "#58A6E7",
+    "C++": "#579DFF",
+    "JavaScript": "#F7DF1E",
+    "TypeScript": "#428AE0",
+    "Node.js": "#72C75D",
+    "React": "#61DAFB",
+    "Next.js": "#FFFFFF",
+    "Django": "#44CF96",
+    "MongoDB": "#4CCD70",
+    "PostgreSQL": "#72B5E7",
+    "Redis": "#FF5148",
+    "Docker": "#2496ED",
+    "Kubernetes": "#598AFF",
+    "Linux": "#FFCD39",
+    "Git": "#FF684C",
+    "PyTorch": "#FF6842"
+  }
+}

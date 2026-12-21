@@ -1,0 +1,7 @@
+node_modules/
+profile/data/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
