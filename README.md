@@ -13,11 +13,11 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Sample data. Commits 846, PRs 47, Issues 16, Stars 125, Repos 32"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Sample data. Python 41%, TypeScript 23%, Go 17%, Java 11%, Rust 8%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Commits 400, PRs 2, Issues 0, Stars 2, Repos 57"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Java 39%, C++ 18%, TypeScript 10%, Python 10%, C 9%, Other 14%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Sample data. Contributions 1795 2025-01-01 / 2025-12-31; Current streak 2 2025-12-30 / 2025-12-31; Longest streak 17 2025-12-12 / 2025-12-28"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions 458 2025-12-21 / 2026-12-21; Current streak 7 2026-12-15 / 2026-12-21; Longest streak 18 2026-11-18 / 2026-12-05"></picture>
 </p>
 
 <p align="center">
